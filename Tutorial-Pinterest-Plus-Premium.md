@@ -8,7 +8,7 @@ Ths tutorial for sorting your pinterest:
 
 if you are confused about looking for what topic, enter a few words and press the suggest button, this extension will give you some recommended examples like Pinterest suggest to you
 
-#Pinterest Plus Premium - Download
+# Pinterest Plus Premium - Download
 Ths tutorial for download your pinterest:
 * This function will download image to your default downloads browser path
 * This function download deskripsi too the Pin with .txt file
